@@ -1,0 +1,20 @@
+# All hyperparameters of the experiments (read by the shell scripts; values mirrored in code defaults)
+data:
+  train: alignments/modeling/qalb14/qalb14_train.txt   # last 1000 sentences held out
+  calibration: qalb/2014/dev/QALB-2014-L1-Dev.m2
+  tests: [qalb14_test, qalb15_l1_test, qalb15_l2_test, zaebuc_test]
+  min_tag_count: 5
+  min_word_count: 2
+  chunk_tokens: 128
+model: {d: 256, layers: 6, heads: 4, d_ff: 1024, word_emb: 192, char_emb: 32, char_filters: 64, char_widths: [2, 3, 4], dropout: 0.1}
+training: {optimizer: AdamW, lr: 5.0e-4, weight_decay: 0.01, warmup_steps: 500, schedule: linear-decay, max_batch_tokens: 3000, epochs: 5, grad_clip: 1.0, seeds: [1, 2, 3, 4, 5]}
+baselines: {shallow_layers: 3, hybrid: "3 transformer layers + BiGRU(d/2 per direction) + sigmoid gate", single_exit_layers: 6, single_exit_seeds: [1, 2, 3]}
+rcee:
+  lambda_exit: [0.80, 0.85, 0.90, 0.93, 0.95, 0.97, 0.98, 0.99, 0.995, 0.999]
+  lambda_edit: [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  exit_scores: [keep, maxprob]
+  alpha_oc: 0.015
+  alpha_c: 0.03
+  delta: 0.10
+  temperature_grid: [0.5, 3.0, 0.02]
+timing: {threads: 1, batch_size: 1, repetitions: 3, assumed_power_w_per_vcpu: 5.0}
