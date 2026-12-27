@@ -1,0 +1,44 @@
+{
+ "python": "3.13.18",
+ "torch": "2.15.0+cu132",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "ncpu": 2,
+ "threads": 1,
+ "batch": 1,
+ "reps": 7,
+ "subset": 300,
+ "n_batches": 300,
+ "seed": 5,
+ "clocks": {
+  "process_time": {
+   "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+   "resolution": 1e-09,
+   "monotonic": true,
+   "adjustable": false,
+   "empirical_min_step": 2.0199999983816497e-07
+  },
+  "perf_counter": {
+   "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+   "resolution": 1e-09,
+   "monotonic": true,
+   "adjustable": false,
+   "empirical_min_step": 4.099956640857272e-08
+  },
+  "thread_time": {
+   "implementation": "clock_gettime(CLOCK_THREAD_CPUTIME_ID)",
+   "resolution": 1e-09,
+   "monotonic": true,
+   "adjustable": false,
+   "empirical_min_step": 1.9599999934172274e-07
+  },
+  "monotonic": {
+   "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+   "resolution": 1e-09,
+   "monotonic": true,
+   "adjustable": false
+  }
+ },
+ "start_utc": "2026-12-26T20:18:58Z",
+ "end_utc": "2026-12-26T20:22:27Z"
+}

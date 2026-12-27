@@ -1,0 +1,12 @@
+method,d13_pct
+CALM-style exit,-11.690079606185044
+Entropy exit,-11.07806808834001
+Full-depth tagger,-12.003977101325248
+"Multi-exit 3-layer, full depth",-12.11557235961578
+Patience exit,-11.714766437021096
+RC-EE (3-layer encoder),-11.782226565351728
+RC-EE (ours),-12.059556410620331
+"RC-EE (ours), repeat",-11.849917442246994
+Shallow tagger (3 layers),-12.253067420109343
+"Shallow tagger (3 layers), int8",-14.781810452131872
+Transformer-BiGRU fusion (3+GRU),-13.175368417923284

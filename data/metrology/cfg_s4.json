@@ -1,0 +1,149 @@
+{
+ "Full-depth tagger": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "full",
+   null
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "Entropy exit": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "ent",
+   0.4
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "Patience exit": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "pat",
+   1
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "CALM-style exit": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "max",
+   0.8
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "RC-EE (ours)": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "max",
+   0.8
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "Shallow tagger (3 layers)": {
+  "model": "runs/single_L3_s4",
+  "policy": [
+   "full",
+   null
+  ],
+  "seed": 4
+ },
+ "Shallow tagger (3 layers), int8": {
+  "model": "runs/single_L3_s4",
+  "policy": [
+   "full",
+   null
+  ],
+  "seed": 4,
+  "quant": true
+ },
+ "Transformer-BiGRU fusion (3+GRU)": {
+  "model": "runs/hybrid_L3_s4",
+  "policy": [
+   "full",
+   null
+  ],
+  "seed": 4
+ },
+ "Multi-exit 3-layer, full depth": {
+  "model": "runs/multiexit_L3_s4",
+  "policy": [
+   "full",
+   null
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "RC-EE (3-layer encoder)": {
+  "model": "runs/multiexit_L3_s4",
+  "policy": [
+   "keep",
+   0.8
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ },
+ "RC-EE (ours), repeat": {
+  "model": "runs/multiexit_L6_s4",
+  "policy": [
+   "max",
+   0.8
+  ],
+  "temp": [
+   1.0,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863,
+   0.9800000190734863
+  ],
+  "seed": 4
+ }
+}
