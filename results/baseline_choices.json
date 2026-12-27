@@ -1,0 +1,427 @@
+{
+ "1": {
+  "Full-depth tagger": [
+   "full_argmax"
+  ],
+  "Keep-bias tagger": [
+   "bias",
+   0.35,
+   0.0
+  ],
+  "Entropy exit": [
+   "ent_argmax",
+   0.8
+  ],
+  "Patience exit": [
+   "pat_argmax",
+   1
+  ],
+  "CALM-style exit": [
+   "max_argmax",
+   0.8
+  ],
+  "RC-EE (ours)": [
+   "max",
+   0.8,
+   0.85
+  ],
+  "ablation": {
+   "RC-EE (full)": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "w/o early exit": [
+    "qalb14_dev",
+    "keep",
+    1.0,
+    0.85
+   ],
+   "w/o edit gating": [
+    "qalb14_dev",
+    "keep_argmax",
+    0.8
+   ],
+   "keep-score exit only": [
+    "qalb14_dev",
+    "keep",
+    0.85,
+    0.85
+   ],
+   "keep-score exit, T=1": [
+    "qalb14_dev",
+    "keepT1",
+    0.85,
+    0.85
+   ],
+   "max-prob exit only": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "Bonferroni over grid": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.9
+   ],
+   "w/o statistical correction": [
+    "qalb14_dev",
+    "keep",
+    0.8,
+    0.85
+   ]
+  },
+  "n_valid": 68
+ },
+ "2": {
+  "Full-depth tagger": [
+   "full_argmax"
+  ],
+  "Keep-bias tagger": [
+   "bias",
+   0.35,
+   0.0
+  ],
+  "Entropy exit": [
+   "ent_argmax",
+   0.8
+  ],
+  "Patience exit": [
+   "pat_argmax",
+   1
+  ],
+  "CALM-style exit": [
+   "max_argmax",
+   0.8
+  ],
+  "RC-EE (ours)": [
+   "max",
+   0.8,
+   0.85
+  ],
+  "ablation": {
+   "RC-EE (full)": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "w/o early exit": [
+    "qalb14_dev",
+    "keep",
+    1.0,
+    0.85
+   ],
+   "w/o edit gating": [
+    "qalb14_dev",
+    "keep_argmax",
+    0.8
+   ],
+   "keep-score exit only": [
+    "qalb14_dev",
+    "keep",
+    0.9,
+    0.9
+   ],
+   "keep-score exit, T=1": [
+    "qalb14_dev",
+    "keepT1",
+    0.9,
+    0.9
+   ],
+   "max-prob exit only": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "Bonferroni over grid": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.95
+   ],
+   "w/o statistical correction": [
+    "qalb14_dev",
+    "keep",
+    0.8,
+    0.75
+   ]
+  },
+  "n_valid": 55
+ },
+ "3": {
+  "Full-depth tagger": [
+   "full_argmax"
+  ],
+  "Keep-bias tagger": [
+   "bias",
+   0.2,
+   0.0
+  ],
+  "Entropy exit": [
+   "ent_argmax",
+   0.8
+  ],
+  "Patience exit": [
+   "pat_argmax",
+   1
+  ],
+  "CALM-style exit": [
+   "max_argmax",
+   0.8
+  ],
+  "RC-EE (ours)": [
+   "max",
+   0.8,
+   0.85
+  ],
+  "ablation": {
+   "RC-EE (full)": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "w/o early exit": [
+    "qalb14_dev",
+    "keep",
+    1.0,
+    0.8
+   ],
+   "w/o edit gating": [
+    "qalb14_dev",
+    "keep_argmax",
+    0.8
+   ],
+   "keep-score exit only": [
+    "qalb14_dev",
+    "keep",
+    0.85,
+    0.8
+   ],
+   "keep-score exit, T=1": [
+    "qalb14_dev",
+    "keepT1",
+    0.85,
+    0.8
+   ],
+   "max-prob exit only": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "Bonferroni over grid": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.9
+   ],
+   "w/o statistical correction": [
+    "qalb14_dev",
+    "keep",
+    0.8,
+    0.8
+   ]
+  },
+  "n_valid": 82
+ },
+ "4": {
+  "Full-depth tagger": [
+   "full_argmax"
+  ],
+  "Keep-bias tagger": [
+   "bias",
+   0.3,
+   0.0
+  ],
+  "Entropy exit": [
+   "ent_argmax",
+   0.4
+  ],
+  "Patience exit": [
+   "pat_argmax",
+   1
+  ],
+  "CALM-style exit": [
+   "max_argmax",
+   0.8
+  ],
+  "RC-EE (ours)": [
+   "max",
+   0.8,
+   0.85
+  ],
+  "ablation": {
+   "RC-EE (full)": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "w/o early exit": [
+    "qalb14_dev",
+    "keep",
+    1.0,
+    0.85
+   ],
+   "w/o edit gating": [
+    "qalb14_dev",
+    "keep_argmax",
+    0.95
+   ],
+   "keep-score exit only": [
+    "qalb14_dev",
+    "keep",
+    0.85,
+    0.85
+   ],
+   "keep-score exit, T=1": [
+    "qalb14_dev",
+    "keepT1",
+    0.85,
+    0.85
+   ],
+   "max-prob exit only": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "Bonferroni over grid": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.95
+   ],
+   "w/o statistical correction": [
+    "qalb14_dev",
+    "keep",
+    0.8,
+    0.8
+   ]
+  },
+  "n_valid": 58
+ },
+ "5": {
+  "Full-depth tagger": [
+   "full_argmax"
+  ],
+  "Keep-bias tagger": [
+   "bias",
+   0.3,
+   0.0
+  ],
+  "Entropy exit": [
+   "ent_argmax",
+   0.8
+  ],
+  "Patience exit": [
+   "pat_argmax",
+   1
+  ],
+  "CALM-style exit": [
+   "max_argmax",
+   0.8
+  ],
+  "RC-EE (ours)": [
+   "max",
+   0.8,
+   0.85
+  ],
+  "ablation": {
+   "RC-EE (full)": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "w/o early exit": [
+    "qalb14_dev",
+    "keep",
+    1.0,
+    0.85
+   ],
+   "w/o edit gating": [
+    "qalb14_dev",
+    "keep_argmax",
+    0.8
+   ],
+   "keep-score exit only": [
+    "qalb14_dev",
+    "keep",
+    0.9,
+    0.9
+   ],
+   "keep-score exit, T=1": [
+    "qalb14_dev",
+    "keepT1",
+    0.9,
+    0.85
+   ],
+   "max-prob exit only": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.85
+   ],
+   "Bonferroni over grid": [
+    "qalb14_dev",
+    "max",
+    0.8,
+    0.95
+   ],
+   "w/o statistical correction": [
+    "qalb14_dev",
+    "keep",
+    0.8,
+    0.8
+   ]
+  },
+  "n_valid": 56
+ },
+ "L3_1": {
+  "RC-EE (3-layer encoder)": [
+   "qalb14_dev",
+   "keep",
+   0.8,
+   0.85
+  ]
+ },
+ "L3_2": {
+  "RC-EE (3-layer encoder)": [
+   "qalb14_dev",
+   "keep",
+   0.8,
+   0.85
+  ]
+ },
+ "L3_3": {
+  "RC-EE (3-layer encoder)": [
+   "qalb14_dev",
+   "keep",
+   0.8,
+   0.8
+  ]
+ },
+ "L3_4": {
+  "RC-EE (3-layer encoder)": [
+   "qalb14_dev",
+   "keep",
+   0.8,
+   0.85
+  ]
+ },
+ "L3_5": {
+  "RC-EE (3-layer encoder)": [
+   "qalb14_dev",
+   "keep",
+   0.8,
+   0.85
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "python": "3.13.18",
+ "torch": "2.15.0+cu132",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "os": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+ "cpu": "\t: Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "ncpu": 2,
+ "mem_gb": 8.4,
+ "sets": {
+  "qalb14_dev": {
+   "sents": 1017,
+   "tokens": 53863,
+   "edits": 16659
+  },
+  "qalb14_test": {
+   "sents": 968,
+   "tokens": 51322,
+   "edits": 16378
+  },
+  "qalb15_l1_test": {
+   "sents": 920,
+   "tokens": 48547,
+   "edits": 13299
+  },
+  "qalb15_l2_test": {
+   "sents": 158,
+   "tokens": 22808,
+   "edits": 6647
+  },
+  "zaebuc_test": {
+   "sents": 31,
+   "tokens": 5118,
+   "edits": 1353
+  }
+ }
+}

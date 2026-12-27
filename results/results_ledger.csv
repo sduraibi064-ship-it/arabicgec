@@ -1,0 +1,376 @@
+claim_id,metric,value,std,n_runs,rendered,source_file,script
+OursFtest,M2 F0.5 QALB14 test RC-EE,69.11,,5.0,69.1,main_results.csv,code/make_outputs.py
+FullFtest,M2 F0.5 QALB14 test full,69.728,,5.0,69.7,main_results.csv,code/make_outputs.py
+OursPtest,M2 P QALB14 test RC-EE,86.168,,5.0,86.2,,code/make_outputs.py
+FullPtest,M2 P QALB14 test full,81.87599999999999,,5.0,81.9,,code/make_outputs.py
+OursOCRTest,OCR test RC-EE,0.497839326779706,,5.0,0.50,,code/make_outputs.py
+FullOCRTest,OCR test full,1.626443607692498,,5.0,1.63,,code/make_outputs.py
+OursKappaTest,relative compute RC-EE test,73.13260414084888,,5.0,73.1,,code/make_outputs.py
+CPUSavePct,CPU time saving vs full,16.730562540596473,,5.0,16.7,timing.csv,code/make_outputs.py
+OursMs,CPU ms/sentence RC-EE,6.48362353409091,,5.0,6.48,,code/make_outputs.py
+FullMs,CPU ms/sentence full,7.786318404338783,,5.0,7.79,,code/make_outputs.py
+mJOurs,est. energy mJ/sentence RC-EE,32.41811767045455,,5.0,32.4,,code/make_outputs.py
+mJFull,est. energy mJ/sentence full,38.931592021693916,,5.0,38.9,,code/make_outputs.py
+OCRRedPct,OCR reduction vs full,69.39092604101958,,,69.4,,code/make_outputs.py
+FDropPts,F0.5 drop vs full,0.6179999999999963,,,0.6,,code/make_outputs.py
+PGainPts,precision gain vs full,4.292000000000018,,,4.3,,code/make_outputs.py
+FFull,M2 F0.5 test Full-depth tagger,69.728,,5.0,69.7,,code/make_outputs.py
+PFull,M2 P test Full-depth tagger,81.87599999999999,,5.0,81.9,,code/make_outputs.py
+RFull,M2 R test Full-depth tagger,43.812,,5.0,43.8,,code/make_outputs.py
+OCRFull,OCR test Full-depth tagger,1.626443607692498,,5.0,1.63,,code/make_outputs.py
+RocFull,"certified over-correction risk R_oc on test, Full-depth tagger",1.273611740500666,,5.0,1.27,,code/make_outputs.py
+KappaFull,relative compute test Full-depth tagger,100.0,,5.0,100.0,,code/make_outputs.py
+MsFull,CPU ms/sentence Full-depth tagger,7.786318404338783,,5.0,7.79,,code/make_outputs.py
+RelCPUFull,CPU time relative to full Full-depth tagger,100.0,,5.0,100,,code/make_outputs.py
+FBias,M2 F0.5 test Keep-bias tagger,69.704,,5.0,69.7,,code/make_outputs.py
+PBias,M2 P test Keep-bias tagger,86.77199999999999,,5.0,86.8,,code/make_outputs.py
+RBias,M2 R test Keep-bias tagger,39.018,,5.0,39.0,,code/make_outputs.py
+OCRBias,OCR test Keep-bias tagger,0.57112531904677,,5.0,0.57,,code/make_outputs.py
+RocBias,"certified over-correction risk R_oc on test, Keep-bias tagger",0.44190761868381595,,5.0,0.44,,code/make_outputs.py
+KappaBias,relative compute test Keep-bias tagger,100.0,,5.0,100.0,,code/make_outputs.py
+MsBias,CPU ms/sentence Keep-bias tagger,7.786318404338783,,5.0,7.79,,code/make_outputs.py
+RelCPUBias,CPU time relative to full Keep-bias tagger,100.0,,5.0,100,,code/make_outputs.py
+FEnt,M2 F0.5 test Entropy exit,69.502,,5.0,69.5,,code/make_outputs.py
+PEnt,M2 P test Entropy exit,80.81799999999998,,5.0,80.8,,code/make_outputs.py
+REnt,M2 R test Entropy exit,44.592,,5.0,44.6,,code/make_outputs.py
+OCREnt,OCR test Entropy exit,1.9852922594829503,,5.0,1.99,,code/make_outputs.py
+RocEnt,"certified over-correction risk R_oc on test, Entropy exit",1.549613671251766,,5.0,1.55,,code/make_outputs.py
+KappaEnt,relative compute test Entropy exit,79.93265723406789,,5.0,79.9,,code/make_outputs.py
+MsEnt,CPU ms/sentence Entropy exit,7.212013603305834,,5.0,7.21,,code/make_outputs.py
+RelCPUEnt,CPU time relative to full Entropy exit,92.62418037370617,,5.0,93,,code/make_outputs.py
+FPat,M2 F0.5 test Patience exit,69.778,,5.0,69.8,,code/make_outputs.py
+PPat,M2 P test Patience exit,81.736,,5.0,81.7,,code/make_outputs.py
+RPat,M2 R test Patience exit,44.054,,5.0,44.1,,code/make_outputs.py
+OCRPat,OCR test Patience exit,1.701751282504858,,5.0,1.70,,code/make_outputs.py
+RocPat,"certified over-correction risk R_oc on test, Patience exit",1.337226531976748,,5.0,1.34,,code/make_outputs.py
+KappaPat,relative compute test Patience exit,54.424516432491586,,5.0,54.4,,code/make_outputs.py
+MsPat,CPU ms/sentence Patience exit,6.6492681845041135,,5.0,6.65,,code/make_outputs.py
+RelCPUPat,CPU time relative to full Patience exit,85.39681835768404,,5.0,85,,code/make_outputs.py
+FCalm,M2 F0.5 test CALM-style exit,69.486,,5.0,69.5,,code/make_outputs.py
+PCalm,M2 P test CALM-style exit,80.794,,5.0,80.8,,code/make_outputs.py
+RCalm,M2 R test CALM-style exit,44.593999999999994,,5.0,44.6,,code/make_outputs.py
+OCRCalm,OCR test CALM-style exit,1.990346465846196,,5.0,1.99,,code/make_outputs.py
+RocCalm,"certified over-correction risk R_oc on test, CALM-style exit",1.5533887740700942,,5.0,1.55,,code/make_outputs.py
+KappaCalm,relative compute test CALM-style exit,73.13260414084888,,5.0,73.1,,code/make_outputs.py
+MsCalm,CPU ms/sentence CALM-style exit,6.529142290702521,,5.0,6.53,,code/make_outputs.py
+RelCPUCalm,CPU time relative to full CALM-style exit,83.85403667880158,,5.0,84,,code/make_outputs.py
+FShallow,M2 F0.5 test Shallow tagger (3 layers),70.598,,5.0,70.6,,code/make_outputs.py
+PShallow,M2 P test Shallow tagger (3 layers),81.92999999999999,,5.0,81.9,,code/make_outputs.py
+RShallow,M2 R test Shallow tagger (3 layers),45.525999999999996,,5.0,45.5,,code/make_outputs.py
+OCRShallow,OCR test Shallow tagger (3 layers),1.8811756084000861,,5.0,1.88,,code/make_outputs.py
+RocShallow,"certified over-correction risk R_oc on test, Shallow tagger (3 layers)",1.4690493255999078,,5.0,1.47,,code/make_outputs.py
+KappaShallow,relative compute test Shallow tagger (3 layers),57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsShallow,CPU ms/sentence Shallow tagger (3 layers),4.456855732851224,,5.0,4.46,,code/make_outputs.py
+RelCPUShallow,CPU time relative to full Shallow tagger (3 layers),57.23957718409927,,5.0,57,,code/make_outputs.py
+FHybrid,M2 F0.5 test Transformer-BiGRU fusion (3+GRU),72.392,,5.0,72.4,,code/make_outputs.py
+PHybrid,M2 P test Transformer-BiGRU fusion (3+GRU),81.702,,5.0,81.7,,code/make_outputs.py
+RHybrid,M2 R test Transformer-BiGRU fusion (3+GRU),49.76,,5.0,49.8,,code/make_outputs.py
+OCRHybrid,OCR test Transformer-BiGRU fusion (3+GRU),2.0985064820196557,,5.0,2.10,,code/make_outputs.py
+RocHybrid,"certified over-correction risk R_oc on test, Transformer-BiGRU fusion (3+GRU)",1.6382345029345724,,5.0,1.64,,code/make_outputs.py
+KappaHybrid,relative compute test Transformer-BiGRU fusion (3+GRU),64.88036253862212,,5.0,64.9,,code/make_outputs.py
+MsHybrid,CPU ms/sentence Transformer-BiGRU fusion (3+GRU),5.156147275619784,,5.0,5.16,,code/make_outputs.py
+RelCPUHybrid,CPU time relative to full Transformer-BiGRU fusion (3+GRU),66.22060655452538,,5.0,66,,code/make_outputs.py
+FOurs,M2 F0.5 test RC-EE (ours),69.11,,5.0,69.1,,code/make_outputs.py
+POurs,M2 P test RC-EE (ours),86.168,,5.0,86.2,,code/make_outputs.py
+ROurs,M2 R test RC-EE (ours),38.568000000000005,,5.0,38.6,,code/make_outputs.py
+OCROurs,OCR test RC-EE (ours),0.497839326779706,,5.0,0.50,,code/make_outputs.py
+RocOurs,"certified over-correction risk R_oc on test, RC-EE (ours)",0.38406444717557997,,5.0,0.38,,code/make_outputs.py
+KappaOurs,relative compute test RC-EE (ours),73.13260414084888,,5.0,73.1,,code/make_outputs.py
+MsOurs,CPU ms/sentence RC-EE (ours),6.48362353409091,,5.0,6.48,,code/make_outputs.py
+RelCPUOurs,CPU time relative to full RC-EE (ours),83.26943745940353,,5.0,83,,code/make_outputs.py
+FShallowGate,M2 F0.5 test Shallow tagger (3 layers) + certified gate,69.972,,5.0,70.0,,code/make_outputs.py
+PShallowGate,M2 P test Shallow tagger (3 layers) + certified gate,86.642,,5.0,86.6,,code/make_outputs.py
+RShallowGate,M2 R test Shallow tagger (3 layers) + certified gate,39.548,,5.0,39.5,,code/make_outputs.py
+OCRShallowGate,OCR test Shallow tagger (3 layers) + certified gate,0.55191933486644,,5.0,0.55,,code/make_outputs.py
+RocShallowGate,"certified over-correction risk R_oc on test, Shallow tagger (3 layers) + certified gate",0.42711315252216797,,5.0,0.43,,code/make_outputs.py
+KappaShallowGate,relative compute test Shallow tagger (3 layers) + certified gate,57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsShallowGate,CPU ms/sentence Shallow tagger (3 layers) + certified gate,4.456855732851224,,5.0,4.46,,code/make_outputs.py
+RelCPUShallowGate,CPU time relative to full Shallow tagger (3 layers) + certified gate,57.23957718409927,,5.0,57,,code/make_outputs.py
+FHybridGate,M2 F0.5 test Transformer-BiGRU fusion (3+GRU) + certified gate,71.288,,5.0,71.3,,code/make_outputs.py
+PHybridGate,M2 P test Transformer-BiGRU fusion (3+GRU) + certified gate,85.84200000000001,,5.0,85.8,,code/make_outputs.py
+RHybridGate,M2 R test Transformer-BiGRU fusion (3+GRU) + certified gate,42.513999999999996,,5.0,42.5,,code/make_outputs.py
+OCRHybridGate,OCR test Transformer-BiGRU fusion (3+GRU) + certified gate,0.7207298273988461,,5.0,0.72,,code/make_outputs.py
+RocHybridGate,"certified over-correction risk R_oc on test, Transformer-BiGRU fusion (3+GRU) + certified gate",0.558510354743456,,5.0,0.56,,code/make_outputs.py
+KappaHybridGate,relative compute test Transformer-BiGRU fusion (3+GRU) + certified gate,64.88036253862212,,5.0,64.9,,code/make_outputs.py
+MsHybridGate,CPU ms/sentence Transformer-BiGRU fusion (3+GRU) + certified gate,5.156147275619784,,5.0,5.16,,code/make_outputs.py
+RelCPUHybridGate,CPU time relative to full Transformer-BiGRU fusion (3+GRU) + certified gate,66.22060655452538,,5.0,66,,code/make_outputs.py
+FMultiThree,"M2 F0.5 test Multi-exit 3-layer, full depth",69.8,,5.0,69.8,,code/make_outputs.py
+PMultiThree,"M2 P test Multi-exit 3-layer, full depth",81.878,,5.0,81.9,,code/make_outputs.py
+RMultiThree,"M2 R test Multi-exit 3-layer, full depth",43.94,,5.0,43.9,,code/make_outputs.py
+OCRMultiThree,"OCR test Multi-exit 3-layer, full depth",1.7022567031411842,,5.0,1.70,,code/make_outputs.py
+RocMultiThree,"certified over-correction risk R_oc on test, Multi-exit 3-layer, full depth",1.32610750340727,,5.0,1.33,,code/make_outputs.py
+KappaMultiThree,"relative compute test Multi-exit 3-layer, full depth",57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsMultiThree,"CPU ms/sentence Multi-exit 3-layer, full depth",4.954124403719021,,5.0,4.95,,code/make_outputs.py
+RelCPUMultiThree,"CPU time relative to full Multi-exit 3-layer, full depth",63.62601869656943,,5.0,64,,code/make_outputs.py
+FOursThree,M2 F0.5 test RC-EE (3-layer encoder),68.71799999999999,,5.0,68.7,,code/make_outputs.py
+POursThree,M2 P test RC-EE (3-layer encoder),86.258,,5.0,86.3,,code/make_outputs.py
+ROursThree,M2 R test RC-EE (3-layer encoder),37.89399999999999,,5.0,37.9,,code/make_outputs.py
+OCROursThree,OCR test RC-EE (3-layer encoder),0.440726794875028,,5.0,0.44,,code/make_outputs.py
+RocOursThree,"certified over-correction risk R_oc on test, RC-EE (3-layer encoder)",0.340969041535174,,5.0,0.34,,code/make_outputs.py
+KappaOursThree,relative compute test RC-EE (3-layer encoder),45.56419146386492,,5.0,45.6,,code/make_outputs.py
+MsOursThree,CPU ms/sentence RC-EE (3-layer encoder),4.334571428099162,,5.0,4.33,,code/make_outputs.py
+RelCPUOursThree,CPU time relative to full RC-EE (3-layer encoder),55.66907494668855,,5.0,56,,code/make_outputs.py
+FShallowBias,M2 F0.5 test Shallow tagger (3 layers) + keep bias,70.676,,5.0,70.7,,code/make_outputs.py
+PShallowBias,M2 P test Shallow tagger (3 layers) + keep bias,86.836,,5.0,86.8,,code/make_outputs.py
+RShallowBias,M2 R test Shallow tagger (3 layers) + keep bias,40.519999999999996,,5.0,40.5,,code/make_outputs.py
+OCRShallowBias,OCR test Shallow tagger (3 layers) + keep bias,0.7273002956710681,,5.0,0.73,,code/make_outputs.py
+RocShallowBias,"certified over-correction risk R_oc on test, Shallow tagger (3 layers) + keep bias",0.563820774051878,,5.0,0.56,,code/make_outputs.py
+KappaShallowBias,relative compute test Shallow tagger (3 layers) + keep bias,57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsShallowBias,CPU ms/sentence Shallow tagger (3 layers) + keep bias,4.456855732851224,,5.0,4.46,,code/make_outputs.py
+RelCPUShallowBias,CPU time relative to full Shallow tagger (3 layers) + keep bias,57.23957718409927,,5.0,57,,code/make_outputs.py
+FHybridBias,M2 F0.5 test Transformer-BiGRU fusion (3+GRU) + keep bias,72.19,,5.0,72.2,,code/make_outputs.py
+PHybridBias,M2 P test Transformer-BiGRU fusion (3+GRU) + keep bias,86.78799999999998,,5.0,86.8,,code/make_outputs.py
+RHybridBias,M2 R test Transformer-BiGRU fusion (3+GRU) + keep bias,43.184,,5.0,43.2,,code/make_outputs.py
+OCRHybridBias,OCR test Transformer-BiGRU fusion (3+GRU) + keep bias,0.815748907027868,,5.0,0.82,,code/make_outputs.py
+RocHybridBias,"certified over-correction risk R_oc on test, Transformer-BiGRU fusion (3+GRU) + keep bias",0.6341692513757621,,5.0,0.63,,code/make_outputs.py
+KappaHybridBias,relative compute test Transformer-BiGRU fusion (3+GRU) + keep bias,64.88036253862212,,5.0,64.9,,code/make_outputs.py
+MsHybridBias,CPU ms/sentence Transformer-BiGRU fusion (3+GRU) + keep bias,5.156147275619784,,5.0,5.16,,code/make_outputs.py
+RelCPUHybridBias,CPU time relative to full Transformer-BiGRU fusion (3+GRU) + keep bias,66.22060655452538,,5.0,66,,code/make_outputs.py
+FInt,"M2 F0.5 test Shallow tagger (3 layers), int8",70.592,,5.0,70.6,,code/make_outputs.py
+PInt,"M2 P test Shallow tagger (3 layers), int8",81.91,,5.0,81.9,,code/make_outputs.py
+RInt,"M2 R test Shallow tagger (3 layers), int8",45.534,,5.0,45.5,,code/make_outputs.py
+OCRInt,"OCR test Shallow tagger (3 layers), int8",1.894316544944526,,5.0,1.89,,code/make_outputs.py
+RocInt,"certified over-correction risk R_oc on test, Shallow tagger (3 layers), int8",1.480284334820294,,5.0,1.48,,code/make_outputs.py
+KappaInt,"relative compute test Shallow tagger (3 layers), int8",57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsInt,"CPU ms/sentence Shallow tagger (3 layers), int8",2.9702945518594723,,5.0,2.97,,code/make_outputs.py
+RelCPUInt,"CPU time relative to full Shallow tagger (3 layers), int8",38.14761222973273,,5.0,38,,code/make_outputs.py
+FIntGate,"M2 F0.5 test Shallow tagger (3 layers), int8 + certified gate",69.99,,5.0,70.0,,code/make_outputs.py
+PIntGate,"M2 P test Shallow tagger (3 layers), int8 + certified gate",86.462,,5.0,86.5,,code/make_outputs.py
+RIntGate,"M2 R test Shallow tagger (3 layers), int8 + certified gate",39.748,,5.0,39.7,,code/make_outputs.py
+OCRIntGate,"OCR test Shallow tagger (3 layers), int8 + certified gate",0.583255414318562,,5.0,0.58,,code/make_outputs.py
+RocIntGate,"certified over-correction risk R_oc on test, Shallow tagger (3 layers), int8 + certified gate",0.45206130180304793,,5.0,0.45,,code/make_outputs.py
+KappaIntGate,"relative compute test Shallow tagger (3 layers), int8 + certified gate",57.454684546639164,,5.0,57.5,,code/make_outputs.py
+MsIntGate,"CPU ms/sentence Shallow tagger (3 layers), int8 + certified gate",2.9702945518594723,,5.0,2.97,,code/make_outputs.py
+RelCPUIntGate,"CPU time relative to full Shallow tagger (3 layers), int8 + certified gate",38.14761222973273,,5.0,38,,code/make_outputs.py
+KappaRedVsShallow,relative compute reduction RC-EE-3 vs Shallow-3+gate,20.695428365152836,,,21,,code/make_outputs.py
+FDiffVsShallow,F0.5 gap Shallow-3+gate minus RC-EE-3,1.2539999999999996,,,1.3,,code/make_outputs.py
+CPUSaveVsShallow,CPU time reduction RC-EE-3 vs Shallow-3,2.7437348678511553,,,3,,code/make_outputs.py
+CPUChangeVsShallow,CPU time change RC-EE-3 relative to Shallow-3 (signed),-2.7437348678511553,,,\ensuremath{-3},,code/make_outputs.py
+OCRRedShallowGatePct,OCR reduction by gate on Shallow-3,70.66093498119297,,,71,,code/make_outputs.py
+FDropShallowGate,F0.5 cost of gate on Shallow-3,0.6260000000000043,,,0.6,,code/make_outputs.py
+FDropHybridGate,F0.5 cost of gate on hybrid,1.104000000000005,,,1.1,,code/make_outputs.py
+OCRRedHybridGatePct,OCR reduction by gate on hybrid,65.65510597302529,,,66,,code/make_outputs.py
+CPUSaveThreePct,CPU time reduction RC-EE-3 vs full 6-layer,44.33092505331145,,,44,,code/make_outputs.py
+OCRRedThreePct,OCR reduction RC-EE-3 vs full 6-layer,72.90242386575547,,,73,,code/make_outputs.py
+OCRExitMin,min OCR of early-exit baselines,1.701751282504858,,,1.70,,code/make_outputs.py
+OCRExitMax,max OCR of early-exit baselines,1.990346465846196,,,1.99,,code/make_outputs.py
+GapToSOTA,gap to Alhafni&Habash 80.5,11.39,,,11.4,,code/make_outputs.py
+ViolLTTPct,violation frequency ltt (n=992.0),0.0,,1000.0,0.0,validity.csv,code/make_outputs.py
+ViolLTTFeas,feasible fraction ltt,100.0,,1000.0,100,,code/make_outputs.py
+ViolEmpPct,violation frequency emp (n=992.0),1.2,,1000.0,1.2,validity.csv,code/make_outputs.py
+ViolEmpFeas,feasible fraction emp,100.0,,1000.0,100,,code/make_outputs.py
+NSplits,number of random splits x seeds,1000.0,,,1000,,code/make_outputs.py
+ViolLTTCPHi,"one-sided 95% Clopper-Pearson upper bound on violation frequency, ltt",0.2991249545095295,,1000.0,0.3,,code/make_outputs.py
+ViolEmpCPHi,"one-sided 95% Clopper-Pearson upper bound on violation frequency, emp",1.9370199285059249,,1000.0,1.9,,code/make_outputs.py
+CostLTTFullCal,mean relative compute selected by ltt at full calibration size,73.13846353243598,,,73.1,validity.csv,code/make_outputs.py
+CostEmpFullCal,mean relative compute selected by emp at full calibration size,68.74501420635863,,,68.7,validity.csv,code/make_outputs.py
+NCalHalf,calibration half size,992.0,,,992,,code/make_outputs.py
+ViolEmpSmallPct,empirical violation at n=50,26.9,,,27,,code/make_outputs.py
+NSmall,smallest calibration size,50.0,,,50,,code/make_outputs.py
+FeasLTTSmallPct,LTT feasible fraction at smallest n,0.0,,,0,,code/make_outputs.py
+ViolEmpTwoFiftyPct,empirical violation at n=250,9.4,,,9,,code/make_outputs.py
+ViolEmpTightPct,max empirical violation over risk levels (full calibration),17.0,,,17,,code/make_outputs.py
+ViolLTTMaxPct,max LTT violation over risk levels,0.0,,,0.0,,code/make_outputs.py
+BindFeasSeeds,seeds certified at alpha_oc=1% (below ungated risk),2.0,,,2,sensitivity.csv,code/make_outputs.py
+BindRoc,test R_oc at alpha_oc=1%,0.14043379588452,,,0.14,sensitivity.csv,code/make_outputs.py
+RealisedOverTarget,realised test R_oc / alpha_oc at default level,0.25604296478371996,,,0.26,sensitivity.csv,code/make_outputs.py
+FeasFiveHundredPct,"share of runs with a valid configuration, n=500, delta=0.1",10.0,,,10,,code/make_outputs.py
+FeasSevenFiftyPct,"share of runs with a valid configuration, n=750, delta=0.1",100.0,,,100,,code/make_outputs.py
+ECEmaxBefore,max per-exit ECE before scaling (%),0.9031750983828999,,,0.90,,code/make_outputs.py
+ECEmaxAfter,max per-exit ECE after scaling (%),1.330428638880912,,,1.33,,code/make_outputs.py
+TauMin,min fitted temperature,0.959999978542328,,,0.96,,code/make_outputs.py
+TauMax,max fitted temperature,1.0,,,1.00,,code/make_outputs.py
+AccLOne,tag accuracy exit 1 (%),83.6207061525213,,,83.6,,code/make_outputs.py
+AccLSix,tag accuracy exit 6 (%),83.85455937230887,,,83.9,,code/make_outputs.py
+ExitErr,mean exit layer erroneous tokens,3.050651008424815,,,3.05,,code/make_outputs.py
+ExitOK,mean exit layer correct words,1.9568571118820468,,,1.96,,code/make_outputs.py
+ExitPunct,mean exit layer punctuation,2.5388411214953273,,,2.54,,code/make_outputs.py
+ExitLOnePct,share of test tokens exiting at layer 1,72.34597248743229,,5.0,72.3,,code/make_outputs.py
+AlphaOCpct,alpha_oc in percent,1.5,,,1.5,,code/make_outputs.py
+AlphaCpct,alpha_c in percent,3.0,,,3,,code/make_outputs.py
+RiskOursQfourteenT,risk_oc RC-EE qalb14_test,0.38406444717557997,,,0.38,,code/make_outputs.py
+FOursQfourteenT,F0.5 RC-EE qalb14_test,69.11,,,69.1,,code/make_outputs.py
+RiskOursQfifteenLone,risk_oc RC-EE qalb15_l1_test,0.341159085224226,,,0.34,,code/make_outputs.py
+FOursQfifteenLone,F0.5 RC-EE qalb15_l1_test,74.72800000000001,,,74.7,,code/make_outputs.py
+RiskOursQfifteenLtwo,risk_oc RC-EE qalb15_l2_test,0.36916654989052,,,0.37,,code/make_outputs.py
+FOursQfifteenLtwo,F0.5 RC-EE qalb15_l2_test,30.0,,,30.0,,code/make_outputs.py
+RiskOursZaebuc,risk_oc RC-EE zaebuc_test,2.3551326239396717,,,2.36,,code/make_outputs.py
+FOursZaebuc,F0.5 RC-EE zaebuc_test,54.52000000000001,,,54.5,,code/make_outputs.py
+SeedsN,number of methods in the seed box plot,16.0,,,16,,code/make_outputs.py
+CostModelR,Pearson r predicted kappa vs measured CPU ratio,0.9906195053951392,,,0.991,timing_sweep.csv,code/make_outputs.py
+CostModelRho,Spearman rho predicted kappa vs measured CPU ratio,0.9870129870129869,,,0.987,timing_sweep.csv,code/make_outputs.py
+MsBOneFull,"CPU ms/sentence at batch size 1, full",11.941952249999805,,,11.94,,code/make_outputs.py
+MsBOneOurs,"CPU ms/sentence at batch size 1, RC-EE",12.75294649235533,,,12.75,,code/make_outputs.py
+MsBOnePat,"CPU ms/sentence at batch size 1, patience exit",8.660216129545432,,,8.66,,code/make_outputs.py
+BOneChangePct,"CPU change at batch 1, RC-EE vs full",6.791136200997094,,,\ensuremath{+7},,code/make_outputs.py
+BOneChangeThreePct,"CPU change at batch 1, RC-EE-3 vs shallow",9.063183240943683,,,\ensuremath{+9},,code/make_outputs.py
+FfastOurs,"fast F0.5 test, RC-EE 6-layer",68.21798649615096,,5.0,68.2,,code/make_outputs.py
+OCRGateSix,"OCR test, certified gate only, 6-layer full depth",0.449318945692548,,5.0,0.45,,code/make_outputs.py
+FfastGateSix,"fast F0.5 test, gate only, 6-layer",68.28260154087411,,5.0,68.3,,code/make_outputs.py
+OCRRedGateSixPct,OCR reduction by gate alone on 6-layer,72.37414543194552,,,72,,code/make_outputs.py
+SelSeeds,seeds in stage-4 selection,5.0,,,5,,code/make_outputs.py
+SelEEB,"stage-4 selections of an early-exit candidate (batched, all eps x seeds)",0.0,,,0,,code/make_outputs.py
+SelRunsB,stage-4 selection runs (batched),30.0,,,30,,code/make_outputs.py
+SelIntB,stage-4 selections of the int8 candidate (batched),17.0,,,17,,code/make_outputs.py
+SelIntEpsZeroB,int8 selections at eps=0.0 (batched),0.0,,,0,,code/make_outputs.py
+SelIntEpsHalfB,int8 selections at eps=0.5 (batched),0.0,,,0,,code/make_outputs.py
+SelIntEpsOneB,int8 selections at eps=1.0 (batched),2.0,,,2,,code/make_outputs.py
+SelIntEpsOneHalfB,int8 selections at eps=1.5 (batched),5.0,,,5,,code/make_outputs.py
+SelIntEpsTwoB,int8 selections at eps=2.0 (batched),5.0,,,5,,code/make_outputs.py
+SelIntEpsThreeB,int8 selections at eps=3.0 (batched),5.0,,,5,,code/make_outputs.py
+SelEEEpsThreeB,early-exit selections at eps=3 (batched),0.0,,,0,,code/make_outputs.py
+SelHybEpsOneB,hybrid+gate selections at eps=1 (batched),3.0,,,3,,code/make_outputs.py
+SelFEpsOneHalfB,"test M2 F0.5 of deployed candidate at eps=1.5 (batched, delta/|M| certification)",69.99,,,70.0,,code/make_outputs.py
+SelOCREpsOneHalfB,test OCR of deployed candidate at eps=1.5 (batched),0.583255414318562,,,0.58,,code/make_outputs.py
+SelShallowEpsOneHalfB,shallow+gate selections at eps=1.5 (batched),0.0,,,0,,code/make_outputs.py
+SelEES,"stage-4 selections of an early-exit candidate (single, all eps x seeds)",0.0,,,0,,code/make_outputs.py
+SelRunsS,stage-4 selection runs (single),30.0,,,30,,code/make_outputs.py
+SelIntS,stage-4 selections of the int8 candidate (single),17.0,,,17,,code/make_outputs.py
+SelIntEpsZeroS,int8 selections at eps=0.0 (single),0.0,,,0,,code/make_outputs.py
+SelIntEpsHalfS,int8 selections at eps=0.5 (single),0.0,,,0,,code/make_outputs.py
+SelIntEpsOneS,int8 selections at eps=1.0 (single),2.0,,,2,,code/make_outputs.py
+SelIntEpsOneHalfS,int8 selections at eps=1.5 (single),5.0,,,5,,code/make_outputs.py
+SelIntEpsTwoS,int8 selections at eps=2.0 (single),5.0,,,5,,code/make_outputs.py
+SelIntEpsThreeS,int8 selections at eps=3.0 (single),5.0,,,5,,code/make_outputs.py
+SelEEEpsThreeS,early-exit selections at eps=3 (single),0.0,,,0,,code/make_outputs.py
+SelHybEpsOneS,hybrid+gate selections at eps=1 (single),3.0,,,3,,code/make_outputs.py
+SelFEpsOneHalfS,"test M2 F0.5 of deployed candidate at eps=1.5 (single, delta/|M| certification)",69.99,,,70.0,,code/make_outputs.py
+SelOCREpsOneHalfS,test OCR of deployed candidate at eps=1.5 (single),0.583255414318562,,,0.58,,code/make_outputs.py
+SelShallowEpsOneHalfS,shallow+gate selections at eps=1.5 (single),0.0,,,0,,code/make_outputs.py
+FQuant,M2 F0.5 test Shallow-3 int8 arg-max,70.592,,5.0,70.6,quant_results.csv,code/make_outputs.py
+OCRQuant,OCR test Shallow-3 int8 arg-max,1.894316544944526,,5.0,1.89,quant_results.csv,code/make_outputs.py
+PQuant,M2 P test Shallow-3 int8 arg-max,81.91000000000001,,5.0,81.9,quant_results.csv,code/make_outputs.py
+RQuant,M2 R test Shallow-3 int8 arg-max,45.534,,5.0,45.5,quant_results.csv,code/make_outputs.py
+FQuantGate,M2 F0.5 test Shallow-3 int8 gate,69.99,,5.0,70.0,quant_results.csv,code/make_outputs.py
+OCRQuantGate,OCR test Shallow-3 int8 gate,0.583255414318562,,5.0,0.58,quant_results.csv,code/make_outputs.py
+PQuantGate,M2 P test Shallow-3 int8 gate,86.462,,5.0,86.5,quant_results.csv,code/make_outputs.py
+RQuantGate,M2 R test Shallow-3 int8 gate,39.748,,5.0,39.7,quant_results.csv,code/make_outputs.py
+FFpCheck,M2 F0.5 test Shallow-3 fp32 arg-max,70.598,,5.0,70.6,quant_results.csv,code/make_outputs.py
+OCRFpCheck,OCR test Shallow-3 fp32 arg-max,1.8811756084000861,,5.0,1.88,quant_results.csv,code/make_outputs.py
+PFpCheck,M2 P test Shallow-3 fp32 arg-max,81.92999999999999,,5.0,81.9,quant_results.csv,code/make_outputs.py
+RFpCheck,M2 R test Shallow-3 fp32 arg-max,45.525999999999996,,5.0,45.5,quant_results.csv,code/make_outputs.py
+FFpGateCheck,M2 F0.5 test Shallow-3 fp32 gate,69.972,,5.0,70.0,quant_results.csv,code/make_outputs.py
+OCRFpGateCheck,OCR test Shallow-3 fp32 gate,0.55191933486644,,5.0,0.55,quant_results.csv,code/make_outputs.py
+PFpGateCheck,M2 P test Shallow-3 fp32 gate,86.64200000000001,,5.0,86.6,quant_results.csv,code/make_outputs.py
+RFpGateCheck,M2 R test Shallow-3 fp32 gate,39.548,,5.0,39.5,quant_results.csv,code/make_outputs.py
+MsQuant,CPU ms/sentence int8 shallow (batch 32),2.970294551859472,,5.0,2.97,quant_timing.csv,code/make_outputs.py
+MsFpPaired,"CPU ms/sentence fp32 shallow, paired with int8 (batch 32)",4.456855732851223,,5.0,4.46,quant_timing.csv,code/make_outputs.py
+QuantSavePct,CPU saving of int8 vs fp32 shallow (batch 32),33.35448284839906,,5.0,33,,code/make_outputs.py
+MsQuantBOne,CPU ms/sentence int8 shallow (batch 1),5.123185618387959,,5.0,5.12,quant_timing.csv,code/make_outputs.py
+MsFpPairedBOne,"CPU ms/sentence fp32 shallow, paired with int8 (batch 1)",7.108280474793467,,5.0,7.11,quant_timing.csv,code/make_outputs.py
+QuantSaveBOnePct,CPU saving of int8 vs fp32 shallow (batch 1),27.926512796516878,,5.0,28,,code/make_outputs.py
+WSRRSix,"test M2_R, RC-EE (ours), WSR p-values",39.862,,5.0,39.9,main_results_wsr.csv,code/make_outputs.py
+HBRSix,"test M2_R, RC-EE (ours), HB p-values",38.568,,5.0,38.6,main_results.csv,code/make_outputs.py
+WSRFSix,"test M2_F05, RC-EE (ours), WSR p-values",68.582,,5.0,68.6,main_results_wsr.csv,code/make_outputs.py
+HBFSix,"test M2_F05, RC-EE (ours), HB p-values",69.11,,5.0,69.1,main_results.csv,code/make_outputs.py
+WSROCRSix,"test OCR, RC-EE (ours), WSR p-values",0.79805918475651,,5.0,0.80,main_results_wsr.csv,code/make_outputs.py
+HBOCRSix,"test OCR, RC-EE (ours), HB p-values",0.497839326779706,,5.0,0.50,main_results.csv,code/make_outputs.py
+WSRRocSix,"test risk_oc, RC-EE (ours), WSR p-values",0.6197796246799561,,5.0,0.62,main_results_wsr.csv,code/make_outputs.py
+HBRocSix,"test risk_oc, RC-EE (ours), HB p-values",0.38406444717557997,,5.0,0.38,main_results.csv,code/make_outputs.py
+WSRKappaSix,"test cost, RC-EE (ours), WSR p-values",68.7938422680757,,5.0,68.8,main_results_wsr.csv,code/make_outputs.py
+HBKappaSix,"test cost, RC-EE (ours), HB p-values",73.13260414084888,,5.0,73.1,main_results.csv,code/make_outputs.py
+WSRRThree,"test M2_R, RC-EE (3-layer encoder), WSR p-values",39.072,,5.0,39.1,main_results_wsr.csv,code/make_outputs.py
+HBRThree,"test M2_R, RC-EE (3-layer encoder), HB p-values",37.89399999999999,,5.0,37.9,main_results.csv,code/make_outputs.py
+WSRFThree,"test M2_F05, RC-EE (3-layer encoder), WSR p-values",68.906,,5.0,68.9,main_results_wsr.csv,code/make_outputs.py
+HBFThree,"test M2_F05, RC-EE (3-layer encoder), HB p-values",68.718,,5.0,68.7,main_results.csv,code/make_outputs.py
+WSROCRThree,"test OCR, RC-EE (3-layer encoder), WSR p-values",0.592858406408728,,5.0,0.59,main_results_wsr.csv,code/make_outputs.py
+HBOCRThree,"test OCR, RC-EE (3-layer encoder), HB p-values",0.440726794875028,,5.0,0.44,main_results.csv,code/make_outputs.py
+WSRRocThree,"test risk_oc, RC-EE (3-layer encoder), WSR p-values",0.45877629446663803,,5.0,0.46,main_results_wsr.csv,code/make_outputs.py
+HBRocThree,"test risk_oc, RC-EE (3-layer encoder), HB p-values",0.340969041535174,,5.0,0.34,main_results.csv,code/make_outputs.py
+WSRKappaThree,"test cost, RC-EE (3-layer encoder), WSR p-values",45.56419146386492,,5.0,45.6,main_results_wsr.csv,code/make_outputs.py
+HBKappaThree,"test cost, RC-EE (3-layer encoder), HB p-values",45.56419146386492,,5.0,45.6,main_results.csv,code/make_outputs.py
+WSRRShallowGate,"test M2_R, Shallow tagger (3 layers) + certified gate, WSR p-values",39.548,,5.0,39.5,main_results_wsr.csv,code/make_outputs.py
+HBRShallowGate,"test M2_R, Shallow tagger (3 layers) + certified gate, HB p-values",39.548,,5.0,39.5,main_results.csv,code/make_outputs.py
+WSRFShallowGate,"test M2_F05, Shallow tagger (3 layers) + certified gate, WSR p-values",69.972,,5.0,70.0,main_results_wsr.csv,code/make_outputs.py
+HBFShallowGate,"test M2_F05, Shallow tagger (3 layers) + certified gate, HB p-values",69.972,,5.0,70.0,main_results.csv,code/make_outputs.py
+WSROCRShallowGate,"test OCR, Shallow tagger (3 layers) + certified gate, WSR p-values",0.55191933486644,,5.0,0.55,main_results_wsr.csv,code/make_outputs.py
+HBOCRShallowGate,"test OCR, Shallow tagger (3 layers) + certified gate, HB p-values",0.55191933486644,,5.0,0.55,main_results.csv,code/make_outputs.py
+WSRRocShallowGate,"test risk_oc, Shallow tagger (3 layers) + certified gate, WSR p-values",0.427113152522168,,5.0,0.43,main_results_wsr.csv,code/make_outputs.py
+HBRocShallowGate,"test risk_oc, Shallow tagger (3 layers) + certified gate, HB p-values",0.427113152522168,,5.0,0.43,main_results.csv,code/make_outputs.py
+WSRKappaShallowGate,"test cost, Shallow tagger (3 layers) + certified gate, WSR p-values",57.454684546639164,,5.0,57.5,main_results_wsr.csv,code/make_outputs.py
+HBKappaShallowGate,"test cost, Shallow tagger (3 layers) + certified gate, HB p-values",57.454684546639164,,5.0,57.5,main_results.csv,code/make_outputs.py
+WSRRHybridGate,"test M2_R, Transformer-BiGRU fusion (3+GRU) + certified gate, WSR p-values",42.514,,5.0,42.5,main_results_wsr.csv,code/make_outputs.py
+HBRHybridGate,"test M2_R, Transformer-BiGRU fusion (3+GRU) + certified gate, HB p-values",42.514,,5.0,42.5,main_results.csv,code/make_outputs.py
+WSRFHybridGate,"test M2_F05, Transformer-BiGRU fusion (3+GRU) + certified gate, WSR p-values",71.288,,5.0,71.3,main_results_wsr.csv,code/make_outputs.py
+HBFHybridGate,"test M2_F05, Transformer-BiGRU fusion (3+GRU) + certified gate, HB p-values",71.288,,5.0,71.3,main_results.csv,code/make_outputs.py
+WSROCRHybridGate,"test OCR, Transformer-BiGRU fusion (3+GRU) + certified gate, WSR p-values",0.720729827398846,,5.0,0.72,main_results_wsr.csv,code/make_outputs.py
+HBOCRHybridGate,"test OCR, Transformer-BiGRU fusion (3+GRU) + certified gate, HB p-values",0.720729827398846,,5.0,0.72,main_results.csv,code/make_outputs.py
+WSRRocHybridGate,"test risk_oc, Transformer-BiGRU fusion (3+GRU) + certified gate, WSR p-values",0.558510354743456,,5.0,0.56,main_results_wsr.csv,code/make_outputs.py
+HBRocHybridGate,"test risk_oc, Transformer-BiGRU fusion (3+GRU) + certified gate, HB p-values",0.558510354743456,,5.0,0.56,main_results.csv,code/make_outputs.py
+WSRKappaHybridGate,"test cost, Transformer-BiGRU fusion (3+GRU) + certified gate, WSR p-values",64.88036253862212,,5.0,64.9,main_results_wsr.csv,code/make_outputs.py
+HBKappaHybridGate,"test cost, Transformer-BiGRU fusion (3+GRU) + certified gate, HB p-values",64.88036253862212,,5.0,64.9,main_results.csv,code/make_outputs.py
+PvalOCRFull,statistical test,0.0005,,,0.0005,stats.json,code/make_outputs.py
+SeedsOCRLower,statistical test (count),5.0,,,5,stats.json,code/make_outputs.py
+PvalFFullMax,statistical test,0.9459,,,0.946,stats.json,code/make_outputs.py
+PvalCPUFull,statistical test,4.6566128730773926e-09,,,\ensuremath{4.7\times10^{-9}},stats.json,code/make_outputs.py
+CliffCPUFull,statistical test,-1.0,,,\ensuremath{-1.000},stats.json,code/make_outputs.py
+NBatches,statistical test (count),31.0,,,31,stats.json,code/make_outputs.py
+PvalThreeVsShallowBatch,statistical test,0.11576238833367825,,,0.116,stats.json,code/make_outputs.py
+SeedsThreeFasterBatch,statistical test (count),5.0,,,5,stats.json,code/make_outputs.py
+SeedsThreeFasterSigBatch,statistical test (count),3.0,,,3,stats.json,code/make_outputs.py
+SeedsThreeSlowerSigBatch,statistical test (count),0.0,,,0,stats.json,code/make_outputs.py
+CliffThreeVsShallowBatch,statistical test,-0.4193548387096774,,,\ensuremath{-0.419},stats.json,code/make_outputs.py
+PvalThreeVsShallowSingle,statistical test,1.7175303663202074e-105,,,\ensuremath{1.7\times10^{-105}},stats.json,code/make_outputs.py
+SeedsThreeFasterSingle,statistical test (count),0.0,,,0,stats.json,code/make_outputs.py
+SeedsThreeFasterSigSingle,statistical test (count),0.0,,,0,stats.json,code/make_outputs.py
+SeedsThreeSlowerSigSingle,statistical test (count),5.0,,,5,stats.json,code/make_outputs.py
+CliffThreeVsShallowSingle,statistical test,0.8024793388429753,,,0.802,stats.json,code/make_outputs.py
+HBSixVsFullBatch,hierarchical bootstrap CPU-time change (%),-16.73056254059646,,,\ensuremath{-16.7},stats.json,code/make_outputs.py
+HBSixVsFullBatchLo,hierarchical bootstrap CPU-time change (%),-17.969486079340957,,,\ensuremath{-18.0},stats.json,code/make_outputs.py
+HBSixVsFullBatchHi,hierarchical bootstrap CPU-time change (%),-15.506440774464838,,,\ensuremath{-15.5},stats.json,code/make_outputs.py
+HBThreeVsShallowBatch,hierarchical bootstrap CPU-time change (%),-2.7437348678511553,,,\ensuremath{-2.7},stats.json,code/make_outputs.py
+HBThreeVsShallowBatchLo,hierarchical bootstrap CPU-time change (%),-4.397065522902482,,,\ensuremath{-4.4},stats.json,code/make_outputs.py
+HBThreeVsShallowBatchHi,hierarchical bootstrap CPU-time change (%),-1.2519836851111281,,,\ensuremath{-1.3},stats.json,code/make_outputs.py
+HBNoiseBatch,hierarchical bootstrap CPU-time change (%),0.9024052998922727,,,\ensuremath{+0.9},stats.json,code/make_outputs.py
+HBNoiseBatchLo,hierarchical bootstrap CPU-time change (%),-0.3653338840785564,,,\ensuremath{-0.4},stats.json,code/make_outputs.py
+HBNoiseBatchHi,hierarchical bootstrap CPU-time change (%),2.319997890224509,,,\ensuremath{+2.3},stats.json,code/make_outputs.py
+HBSixVsFullSingle,hierarchical bootstrap CPU-time change (%),6.791136200997094,,,\ensuremath{+6.8},stats.json,code/make_outputs.py
+HBSixVsFullSingleLo,hierarchical bootstrap CPU-time change (%),6.0078800998801665,,,\ensuremath{+6.0},stats.json,code/make_outputs.py
+HBSixVsFullSingleHi,hierarchical bootstrap CPU-time change (%),7.514385550527244,,,\ensuremath{+7.5},stats.json,code/make_outputs.py
+HBThreeVsShallowSingle,hierarchical bootstrap CPU-time change (%),9.063183240943662,,,\ensuremath{+9.1},stats.json,code/make_outputs.py
+HBThreeVsShallowSingleLo,hierarchical bootstrap CPU-time change (%),8.501544618124433,,,\ensuremath{+8.5},stats.json,code/make_outputs.py
+HBThreeVsShallowSingleHi,hierarchical bootstrap CPU-time change (%),9.515983765740613,,,\ensuremath{+9.5},stats.json,code/make_outputs.py
+HBNoiseSingle,hierarchical bootstrap CPU-time change (%),-0.3829735100598253,,,\ensuremath{-0.4},stats.json,code/make_outputs.py
+HBNoiseSingleLo,hierarchical bootstrap CPU-time change (%),-0.6482565570418175,,,\ensuremath{-0.6},stats.json,code/make_outputs.py
+HBNoiseSingleHi,hierarchical bootstrap CPU-time change (%),-0.08422581003087518,,,\ensuremath{-0.1},stats.json,code/make_outputs.py
+HQShallowGateVsBiasF,hierarchical bootstrap quality difference (points),-0.741141060559225,,,\ensuremath{-0.74},stats.json,code/make_outputs.py
+HQShallowGateVsBiasFLo,hierarchical bootstrap quality difference (points),-0.9096412182734811,,,\ensuremath{-0.91},stats.json,code/make_outputs.py
+HQShallowGateVsBiasFHi,hierarchical bootstrap quality difference (points),-0.5698685077660771,,,\ensuremath{-0.57},stats.json,code/make_outputs.py
+HQShallowGateVsBiasO,hierarchical bootstrap quality difference (points),-0.17538096080462967,,,\ensuremath{-0.18},stats.json,code/make_outputs.py
+HQShallowGateVsBiasOLo,hierarchical bootstrap quality difference (points),-0.25437503680059964,,,\ensuremath{-0.25},stats.json,code/make_outputs.py
+HQShallowGateVsBiasOHi,hierarchical bootstrap quality difference (points),-0.09165453484779135,,,\ensuremath{-0.09},stats.json,code/make_outputs.py
+HQHybridGateVsBiasF,hierarchical bootstrap quality difference (points),-1.1275934181889324,,,\ensuremath{-1.13},stats.json,code/make_outputs.py
+HQHybridGateVsBiasFLo,hierarchical bootstrap quality difference (points),-1.283322799782306,,,\ensuremath{-1.28},stats.json,code/make_outputs.py
+HQHybridGateVsBiasFHi,hierarchical bootstrap quality difference (points),-0.9657750455489165,,,\ensuremath{-0.97},stats.json,code/make_outputs.py
+HQHybridGateVsBiasO,hierarchical bootstrap quality difference (points),-0.09501907962902126,,,\ensuremath{-0.10},stats.json,code/make_outputs.py
+HQHybridGateVsBiasOLo,hierarchical bootstrap quality difference (points),-0.2726518059077507,,,\ensuremath{-0.27},stats.json,code/make_outputs.py
+HQHybridGateVsBiasOHi,hierarchical bootstrap quality difference (points),0.05590068874632697,,,\ensuremath{+0.06},stats.json,code/make_outputs.py
+HQOursVsBiasF,hierarchical bootstrap quality difference (points),-0.7497906438395097,,,\ensuremath{-0.75},stats.json,code/make_outputs.py
+HQOursVsBiasFLo,hierarchical bootstrap quality difference (points),-0.9131926368830778,,,\ensuremath{-0.91},stats.json,code/make_outputs.py
+HQOursVsBiasFHi,hierarchical bootstrap quality difference (points),-0.5799808549623692,,,\ensuremath{-0.58},stats.json,code/make_outputs.py
+HQOursVsBiasO,hierarchical bootstrap quality difference (points),-0.07328599226706428,,,\ensuremath{-0.07},stats.json,code/make_outputs.py
+HQOursVsBiasOLo,hierarchical bootstrap quality difference (points),-0.13158901355581443,,,\ensuremath{-0.13},stats.json,code/make_outputs.py
+HQOursVsBiasOHi,hierarchical bootstrap quality difference (points),-0.016667107038494326,,,\ensuremath{-0.02},stats.json,code/make_outputs.py
+HQOursVsFullF,hierarchical bootstrap quality difference (points),-0.08591237331666557,,,\ensuremath{-0.09},stats.json,code/make_outputs.py
+HQOursVsFullFLo,hierarchical bootstrap quality difference (points),-0.39095049140456667,,,\ensuremath{-0.39},stats.json,code/make_outputs.py
+HQOursVsFullFHi,hierarchical bootstrap quality difference (points),0.2576264221723616,,,\ensuremath{+0.26},stats.json,code/make_outputs.py
+HQOursVsFullO,hierarchical bootstrap quality difference (points),-1.1286042809127899,,,\ensuremath{-1.13},stats.json,code/make_outputs.py
+HQOursVsFullOLo,hierarchical bootstrap quality difference (points),-1.467355339610553,,,\ensuremath{-1.47},stats.json,code/make_outputs.py
+HQOursVsFullOHi,hierarchical bootstrap quality difference (points),-0.8028745943241846,,,\ensuremath{-0.80},stats.json,code/make_outputs.py
+NumTags,metadata,1357.0,,,1357,meta.json,code/make_outputs.py
+TagCoverage,metadata,95.71320089165421,,,95.7,meta.json,code/make_outputs.py
+KeepShareTrain,metadata,70.48674797902396,,,70.5,meta.json,code/make_outputs.py
+ErrTokShare,metadata,29.513252020976044,,,29.5,meta.json,code/make_outputs.py
+TrainSents,metadata,18411.0,,,"18,411",meta.json,code/make_outputs.py
+TrainTokensK,metadata,968.91,,,969,meta.json,code/make_outputs.py
+NumWordsK,metadata,50.546,,,50.5,meta.json,code/make_outputs.py
+ParamsM,metadata,16.659438,,,16.7,meta.json,code/make_outputs.py
+RhoMin,metadata,0.5430452927439853,,,0.54,meta.json,code/make_outputs.py
+HeadShare,metadata,42.69931151953295,,,43,meta.json,code/make_outputs.py
+EmbShare,metadata,8.853497453085286,,,9,meta.json,code/make_outputs.py
+EmbMACsK,metadata,507.904,,,508,meta.json,code/make_outputs.py
+AlphaOC,metadata,0.015,,,0.015,meta.json,code/make_outputs.py
+AlphaC,metadata,0.03,,,0.03,meta.json,code/make_outputs.py
+PowerW,metadata,5.0,,,5,meta.json,code/make_outputs.py
+OracleF,metadata,98.00999999999999,,,98.01,meta.json,code/make_outputs.py
+TrainMinutes,metadata,31.907155779997506,,,32,meta.json,code/make_outputs.py
